@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>The AI Prompt Pack Series &mdash; 5-Book Collection by Jaysen Sordum Barikpoa</title>
+  <meta name="description" content="Explore The AI Prompt Pack Series by Jaysen Sordum Barikpoa. Start with Pack 1: AI Prompts for Digital Marketers — 105 ready-to-use prompts across 6 chapters and 3 skill tiers.">
+  <meta name="keywords" content="AI Prompt Pack Series, AI Prompts for Digital Marketers, Jaysen Barikpoa, ChatGPT Prompts, Claude Prompts, Gemini Prompts, Digital Marketing Prompts, Selar">
+
+  <!-- Open Graph / Social Media Meta Tags -->
+  <meta property="og:title" content="The AI Prompt Pack Series — Jaysen Sordum Barikpoa">
+  <meta property="og:description" content="Practical Prompts for Real-World Work. Toggle through all 5 books in The AI Prompt Pack Series, starting with Pack 1: AI Prompts for Digital Marketers.">
+  <meta property="og:image" content="assets/img/ai-prompt-pack-digital-marketers.png">
+  <meta property="og:url" content="https://jaysensordum.com/ai-prompt-pack-series.html">
+  <meta property="og:type" content="book">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon -->
+  <link href="assets/img/Asset 3-101.png" rel="icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Raleway:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Main & Series CSS -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/book.css" rel="stylesheet">
+  <link href="assets/css/ai-prompt-pack.css" rel="stylesheet">
+</head>
+
+<body class="index-page prompt-pack-page">
+
+  <!-- Header -->
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+      <a href="index.html" class="logo d-flex align-items-center">
+        <h1 class="sitename">Jaysen</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html#hero">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#experience">Experience</a></li>
+          <li><a href="index.html#work">Work</a></li>
+          <li><a href="books.html" class="active">Books</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- 5-Book Series Toggle Switcher -->
+    <section class="series-switcher-section" aria-label="The AI Prompt Pack Series Switcher">
+      <div class="container">
+        <div class="series-switcher-header">
+          <div class="series-label">
+            <i class="bi bi-collection-fill"></i>
+            <span>THE AI PROMPT PACK SERIES &bull; 5-BOOK COLLECTION</span>
+          </div>
+          <span class="series-count-pill">Switch between Packs 1&ndash;5</span>
+        </div>
+
+        <div class="series-tabs-grid" role="tablist">
+          <button type="button" class="series-tab-btn active" data-pack="1" role="tab" aria-selected="true" onclick="selectPack(1)">
+            <div class="tab-pack-top">
+              <span class="tab-pack-num">Pack 01</span>
+              <span class="tab-status-live">Live Now</span>
+            </div>
+            <div class="tab-pack-title">AI Prompts for Digital Marketers</div>
+          </button>
+
+          <button type="button" class="series-tab-btn" data-pack="2" role="tab" aria-selected="false" onclick="selectPack(2)">
+            <div class="tab-pack-top">
+              <span class="tab-pack-num">Pack 02</span>
+              <span class="tab-status-soon">Coming Soon</span>
+            </div>
+            <div class="tab-pack-title">Next Prompt Pack (Vol. 2)</div>
+          </button>
+
+          <button type="button" class="series-tab-btn" data-pack="3" role="tab" aria-selected="false" onclick="selectPack(3)">
+            <div class="tab-pack-top">
+              <span class="tab-pack-num">Pack 03</span>
+              <span class="tab-status-soon">Coming Soon</span>
+            </div>
+            <div class="tab-pack-title">Next Prompt Pack (Vol. 3)</div>
+          </button>
+
+          <button type="button" class="series-tab-btn" data-pack="4" role="tab" aria-selected="false" onclick="selectPack(4)">
+            <div class="tab-pack-top">
+              <span class="tab-pack-num">Pack 04</span>
+              <span class="tab-status-soon">Coming Soon</span>
+            </div>
+            <div class="tab-pack-title">Next Prompt Pack (Vol. 4)</div>
+          </button>
+
+          <button type="button" class="series-tab-btn" data-pack="5" role="tab" aria-selected="false" onclick="selectPack(5)">
+            <div class="tab-pack-top">
+              <span class="tab-pack-num">Pack 05</span>
+              <span class="tab-status-soon">Coming Soon</span>
+            </div>
+            <div class="tab-pack-title">Next Prompt Pack (Vol. 5)</div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PACK 1: AI PROMPTS FOR DIGITAL MARKETERS
+    ========================================================= -->
+    <div id="pack-panel-1" class="pack-panel active" role="tabpanel">
+
+      <!-- Hero Section -->
+      <section class="app-hero">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-6" data-aos="fade-up">
+              <a href="books.html" class="app-back-link">
+                <i class="bi bi-arrow-left"></i> Back to All Books
+              </a>
+
+              <div class="app-tagline">
+                <span class="app-dot"></span>
+                PACK 01 &bull; PRACTICAL PROMPTS FOR REAL-WORLD WORK
+              </div>
+
+              <h1 class="app-title">
+                AI PROMPTS FOR<br>
+                <span class="app-highlight">DIGITAL MARKETERS</span>
+              </h1>
+
+              <h2 class="app-subtitle">
+                Create better content. Run smarter campaigns. Get real results.
+              </h2>
+
+              <p class="app-desc">
+                Most digital marketers already know what needs to be done&mdash;write better ads, plan smarter campaigns, understand the audience, and report results clearly. This pack gives you <strong>105 ready-to-use prompts</strong> built around real weekly marketing tasks, organised across three skill tiers so you can move faster without losing your voice.
+              </p>
+
+              <div class="app-hero-actions">
+                <a href="https://selar.com/02o9hkzp95" target="_blank" class="btn-app-primary">
+                  <i class="bi bi-cart3"></i> BUY ON SELAR
+                </a>
+                <a href="https://nestuge.com/nqqnqva57" target="_blank" class="btn-app-secondary">
+                  <i class="bi bi-bag-check"></i> BUY ON NESTUGE
+                </a>
+                <a href="#pack1-chapters" class="btn-app-secondary">
+                  <i class="bi bi-list-check"></i> View All 6 Chapters
+                </a>
+              </div>
+
+              <div class="app-meta-chips">
+                <span class="app-chip"><i class="bi bi-lightning-charge-fill"></i> 105 Ready-to-Use Prompts</span>
+                <span class="app-chip"><i class="bi bi-layers-fill"></i> 3 Skill Tiers Per Chapter</span>
+                <span class="app-chip"><i class="bi bi-cpu-fill"></i> ChatGPT, Claude &amp; Gemini</span>
+              </div>
+            </div>
+
+            <div class="col-lg-6 text-center" data-aos="fade-left" data-aos-delay="150">
+              <div class="app-mockup-frame">
+                <img loading="lazy" src="assets/img/ai-prompt-pack-digital-marketers.png" alt="AI Prompts for Digital Marketers — The AI Prompt Pack Series Pack 1" class="app-mockup-img">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quote Strip -->
+      <section class="app-quote-strip">
+        <div class="container text-center">
+          <blockquote class="app-quote">
+            &ldquo;The prompts are ready. The results depend on what you bring to them.&rdquo;
+          </blockquote>
+          <p class="text-muted mb-0">&mdash; Jaysen Sordum Barikpoa, <span class="text-teal-accent">Work Smarter With AI</span></p>
+        </div>
+      </section>
+
+      <!-- The 3-Tier Progression & 4-Part Format -->
+      <section class="app-section">
+        <div class="container">
+          <div class="text-center mb-5" data-aos="fade-up">
+            <span class="app-section-tag">HOW THIS PACK WORKS</span>
+            <h2 class="app-section-title">Structured for Speed and Strategic Depth</h2>
+            <p class="app-section-subtitle mx-auto">
+              Every chapter moves deliberately from two-minute wins to complete multi-step workflows that produce agency-grade marketing documents.
+            </p>
+          </div>
+
+          <div class="row g-4 mb-5">
+            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+              <div class="tier-card tier-1">
+                <span class="tier-badge">Tier 1 &bull; Foundation</span>
+                <h3>Simple, Single-Step Prompts</h3>
+                <p>Copy, fill the context brackets, and get usable ad copy, audience summaries, or performance snapshots in under two minutes.</p>
+              </div>
+            </div>
+
+            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+              <div class="tier-card tier-2">
+                <span class="tier-badge">Tier 2 &bull; Intermediate</span>
+                <h3>Role, Context &amp; Power-User</h3>
+                <p>Structured prompts with defined expert roles, audience psychographics, A/B testing angles, and formatted output control.</p>
+              </div>
+            </div>
+
+            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+              <div class="tier-card tier-3">
+                <span class="tier-badge">Tier 3 &bull; Advanced Chain</span>
+                <h3>Multi-Step Chain Workflows</h3>
+                <p>Connected 4-to-6-step sequences where each AI output feeds the next&mdash;producing full campaign strategies, audits, and annual plans.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4-Part Prompt Format -->
+          <div class="row align-items-center g-4 mt-2">
+            <div class="col-lg-5" data-aos="fade-right">
+              <span class="app-section-tag">CONSISTENT DESIGN</span>
+              <h3 class="text-white fw-bold mb-3">The 4-Part Prompt Format</h3>
+              <p class="text-muted" style="line-height: 1.7;">
+                You do not need to be a prompt engineering expert to get results. Every single one of the 105 prompts follows the exact same four-part blueprint so you always know when to use it and how to customise it.
+              </p>
+            </div>
+            <div class="col-lg-7" data-aos="fade-left">
+              <div class="prompt-anatomy-box">
+                <div class="anatomy-row">
+                  <strong class="text-white d-block">1. PROMPT TITLE</strong>
+                  <span class="small text-muted">What the prompt does in five words or fewer.</span>
+                </div>
+                <div class="anatomy-row">
+                  <strong class="text-gold-accent d-block">2. WHEN TO USE IT</strong>
+                  <span class="small text-muted">The exact real-world marketing situation the prompt was built for.</span>
+                </div>
+                <div class="anatomy-row anatomy-highlight">
+                  <strong class="text-teal-accent d-block">3. THE PROMPT</strong>
+                  <span class="small text-light">Ready to copy&mdash;just replace the [BRACKETS] with your product, audience, and numbers.</span>
+                </div>
+                <div class="anatomy-row">
+                  <strong class="text-white d-block">4. PRO TIP</strong>
+                  <span class="small text-muted">Practical advice from real campaign execution on how to sharpen the output even further.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Inside the 6 Chapters -->
+      <section id="pack1-chapters" class="app-section app-section-alt">
+        <div class="container">
+          <div class="text-center mb-5" data-aos="fade-up">
+            <span class="app-section-tag">INSIDE PACK 01</span>
+            <h2 class="app-section-title">6 Chapters &bull; 105 Ready-to-Use Prompts</h2>
+            <p class="app-section-subtitle mx-auto">
+              Jump straight to your biggest marketing bottleneck today, or work through all six chapters to build a complete AI-assisted marketing workflow.
+            </p>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+              <div class="chapter-card">
+                <div class="chapter-num">01</div>
+                <h4>Ad Copy</h4>
+                <p>Facebook, Instagram, Google Search RSAs, TikTok 15-second scripts, WhatsApp broadcast ads, PAS video scripts, and A/B stress-test chains.</p>
+                <span class="chapter-prompt-count">15 Prompts &bull; Tiers 1&ndash;3</span>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="150">
+              <div class="chapter-card">
+                <div class="chapter-num">02</div>
+                <h4>Campaigns</h4>
+                <p>SMART campaign goals, multi-channel content plans, budget allocation, KPI frameworks, seasonal moments, and post-campaign wrap reports.</p>
+                <span class="chapter-prompt-count">15 Prompts &bull; Tiers 1&ndash;3</span>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+              <div class="chapter-card">
+                <div class="chapter-num">03</div>
+                <h4>Audience Research</h4>
+                <p>Buyer personas, pain point ranking, Voice of Customer analysis, awareness readiness levels, survey builders, and competitor overlap mapping.</p>
+                <span class="chapter-prompt-count">15 Prompts &bull; Tiers 1&ndash;3</span>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="250">
+              <div class="chapter-card">
+                <div class="chapter-num">04</div>
+                <h4>Marketing Strategy</h4>
+                <p>One-page strategy summaries, honest SWOTs, brand positioning statements, value-based pricing analysis, GTM plans, and annual roadmaps.</p>
+                <span class="chapter-prompt-count">15 Prompts &bull; Tiers 1&ndash;3</span>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+              <div class="chapter-card">
+                <div class="chapter-num">05</div>
+                <h4>Performance Reports</h4>
+                <p>Plain-language metric explainers, Monday snapshots, client narratives, paid ads &amp; email reviews, ROI justifications, and stakeholder scripts.</p>
+                <span class="chapter-prompt-count">20 Prompts &bull; Tiers 1&ndash;3</span>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="350">
+              <div class="chapter-card">
+                <div class="chapter-num">06</div>
+                <h4>Bonus Prompts</h4>
+                <p>WhatsApp sales funnels, Paystack &amp; Flutterwave checkout copy, bilingual EN/FR copy, few-shot role stacking, and full-year master chains.</p>
+                <span class="chapter-prompt-count">20 Prompts &bull; African Market &amp; Master Chains</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Back Matter Strip -->
+          <div class="row g-4 mt-4">
+            <div class="col-md-4">
+              <div class="p-4 rounded-4 h-100" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08);">
+                <h5 class="text-white fw-bold mb-2"><i class="bi bi-sliders text-teal-accent me-2"></i> Customisation Guide</h5>
+                <p class="small text-muted mb-0">Step-by-step system for replacing brackets with your real context and building a reusable personal prompt library.</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="p-4 rounded-4 h-100" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08);">
+                <h5 class="text-white fw-bold mb-2"><i class="bi bi-check2-square text-teal-accent me-2"></i> AI Marketing Checklist</h5>
+                <p class="small text-muted mb-0">Complete before, during, and after campaign checklist mapping every stage directly to the right prompt.</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="p-4 rounded-4 h-100" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08);">
+                <h5 class="text-white fw-bold mb-2"><i class="bi bi-lightning text-teal-accent me-2"></i> Quick-Reference Index</h5>
+                <p class="small text-muted mb-0">Find the exact chapter and prompt in seconds whenever you need an ad, brief, report, or WhatsApp script fast.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final CTA -->
+      <section class="app-section">
+        <div class="container">
+          <div class="app-cta-banner" data-aos="zoom-in">
+            <div class="row align-items-center g-4">
+              <div class="col-lg-8 text-center text-lg-start">
+                <span class="series-count-pill mb-2 d-inline-block">PACK 01 AVAILABLE NOW</span>
+                <h2 class="text-white fw-bold mt-2 mb-2">Upgrade Your Marketing Workflow Today</h2>
+                <p class="text-light opacity-75 mb-0">
+                  Get instant access to <strong>AI Prompts for Digital Marketers</strong> and browse the entire collection on Jaysen&rsquo;s official Selar Store.
+                </p>
+              </div>
+              <div class="col-lg-4 text-center text-lg-end">
+                <div class="d-flex flex-wrap justify-content-center justify-content-lg-end gap-2">
+                  <a href="https://selar.com/02o9hkzp95" target="_blank" class="btn-app-primary">
+                    <i class="bi bi-cart3"></i> BUY ON SELAR
+                  </a>
+                  <a href="https://nestuge.com/nqqnqva57" target="_blank" class="btn-app-secondary">
+                    <i class="bi bi-bag-check"></i> BUY ON NESTUGE
+                  </a>
+                </div>
+                <div class="small text-white-50 mt-2">Secure Checkout &bull; Instant Digital Download</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- =========================================================
+         PACKS 2–5: UPCOMING SERIES VOLUMES (TOGGLED VIA JS)
+    ========================================================= -->
+    <div id="pack-panel-upcoming" class="pack-panel" role="tabpanel">
+      <section class="app-section">
+        <div class="container">
+          <div class="upcoming-pack-box">
+            <div class="row align-items-center g-5">
+              <div class="col-lg-5 text-center">
+                <div class="upcoming-cover-mockup">
+                  <div class="text-uppercase small fw-bold text-gold-accent mb-2" style="letter-spacing: 2px;">THE AI PROMPT PACK SERIES</div>
+                  <div class="display-6 fw-bold text-white mb-2" id="upcoming-pack-badge">PACK 02</div>
+                  <h3 class="h4 text-white fw-bold mb-3" id="upcoming-cover-title">Upcoming Prompt Pack</h3>
+                  <div class="small text-light opacity-75">Practical Prompts for Real-World Work</div>
+                  <hr style="border-color: rgba(255,255,255,0.2); margin: 22px auto; width: 60px;">
+                  <div class="small fw-bold text-white">JAYSEN S. BARIKPOA</div>
+                </div>
+              </div>
+
+              <div class="col-lg-7">
+                <div class="app-tagline mb-3">
+                  <i class="bi bi-clock-history"></i>
+                  <span id="upcoming-status-label">UPCOMING RELEASE IN THE 5-BOOK SERIES</span>
+                </div>
+
+                <h2 class="app-title" style="font-size: clamp(28px, 3.5vw, 44px);" id="upcoming-main-title">
+                  Pack 02 &mdash; Coming Soon
+                </h2>
+
+                <p class="app-desc" id="upcoming-main-desc">
+                  This volume is part of the 5-book <strong>AI Prompt Pack Series</strong>. Like Pack 1, it is engineered around real-world daily execution with 100+ structured prompts across Foundation, Intermediate, and Advanced Chain tiers.
+                </p>
+
+                <div class="row g-3 mb-4">
+                  <div class="col-sm-6">
+                    <div class="p-3 rounded-3" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08);">
+                      <strong class="text-white d-block mb-1"><i class="bi bi-layers text-teal-accent me-2"></i>3-Tier Progression</strong>
+                      <span class="small text-muted">Foundation, Intermediate &amp; Advanced Chain workflows.</span>
+                    </div>
+                  </div>
+                  <div class="col-sm-6">
+                    <div class="p-3 rounded-3" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08);">
+                      <strong class="text-white d-block mb-1"><i class="bi bi-card-checklist text-teal-accent me-2"></i>4-Part Format</strong>
+                      <span class="small text-muted">Title, When To Use It, Copy-Ready Prompt &amp; Pro Tip.</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="app-hero-actions mb-0">
+                  <button type="button" class="btn-app-primary border-0" onclick="selectPack(1)">
+                    <i class="bi bi-arrow-left"></i> Explore Pack 01 (Live Now)
+                  </button>
+                  <a href="https://selar.com/m/jaysensordumbarikpoa89dlz1aw" target="_blank" class="btn-app-secondary">
+                    <i class="bi bi-shop"></i> Browse Selar Store
+                  </a>
+                  <a href="index.html#contact" class="btn-app-secondary">
+                    <i class="bi bi-bell"></i> Get Notified
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer" class="footer accent-background">
+    <div class="container">
+      <div class="copyright text-center">
+        <p>&copy; <span>Copyright</span> <strong class="px-1 sitename">Jaysen Sordum Barikpoa</strong> <span>All Rights Reserved</span></p>
+      </div>
+      <div class="social-links d-flex justify-content-center">
+        <a href="https://web.facebook.com/jaysensordum" target="_blank"><i class="bi bi-facebook"></i></a>
+        <a href="https://www.instagram.com/jaysensordum?fqnt=MW9nZmlweHIxbmJkcA==" target="_blank"><i class="bi bi-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/jaysen-sordum-barikpoa/" target="_blank"><i class="bi bi-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="assets/js/main.js"></script>
+
+  <!-- 5-Book Series Switcher Logic -->
+  <script>
+    AOS.init({ duration: 800, once: true });
+
+    const upcomingPacks = {
+      2: {
+        badge: 'PACK 02',
+        coverTitle: 'The AI Prompt Pack Series — Vol. 2',
+        mainTitle: 'Pack 02 — Coming Soon',
+        desc: 'Volume 2 of the 5-book AI Prompt Pack Series is currently in development. Every prompt is built around real-world workflows with the 4-Part Prompt Format and 3-Tier Progression.'
+      },
+      3: {
+        badge: 'PACK 03',
+        coverTitle: 'The AI Prompt Pack Series — Vol. 3',
+        mainTitle: 'Pack 03 — Coming Soon',
+        desc: 'Volume 3 of the 5-book AI Prompt Pack Series is currently in development. Designed for professionals who want copy-ready prompts and multi-step chains that deliver consistent results.'
+      },
+      4: {
+        badge: 'PACK 04',
+        coverTitle: 'The AI Prompt Pack Series — Vol. 4',
+        mainTitle: 'Pack 04 — Coming Soon',
+        desc: 'Volume 4 of the 5-book AI Prompt Pack Series is currently in development. Built to integrate seamlessly with ChatGPT, Claude, and Gemini for faster daily execution.'
+      },
+      5: {
+        badge: 'PACK 05',
+        coverTitle: 'The AI Prompt Pack Series — Vol. 5',
+        mainTitle: 'Pack 05 — Coming Soon',
+        desc: 'The fifth and final volume of the 5-book AI Prompt Pack Series is currently in development. Stay tuned or browse released books on Jaysen’s Selar Store.'
+      }
+    };
+
+    function selectPack(packNum) {
+      // Update active tab button
+      document.querySelectorAll('.series-tab-btn').forEach(btn => {
+        const isTarget = Number(btn.getAttribute('data-pack')) === packNum;
+        btn.classList.toggle('active', isTarget);
+        btn.setAttribute('aria-selected', isTarget ? 'true' : 'false');
+      });
+
+      const panel1 = document.getElementById('pack-panel-1');
+      const panelUpcoming = document.getElementById('pack-panel-upcoming');
+
+      if (packNum === 1) {
+        panelUpcoming.classList.remove('active');
+        panel1.classList.add('active');
+      } else {
+        const data = upcomingPacks[packNum];
+        document.getElementById('upcoming-pack-badge').textContent = data.badge;
+        document.getElementById('upcoming-cover-title').textContent = data.coverTitle;
+        document.getElementById('upcoming-main-title').textContent = data.mainTitle;
+        document.getElementById('upcoming-main-desc').textContent = data.desc;
+
+        panel1.classList.remove('active');
+        panelUpcoming.classList.add('active');
+      }
+
+      // Update URL hash cleanly without jumping
+      if (history.replaceState) {
+        history.replaceState(null, null, '#pack-' + packNum);
+      }
+    }
+
+    // Support direct linking via #pack-1 ... #pack-5
+    document.addEventListener('DOMContentLoaded', () => {
+      const match = window.location.hash.match(/^#pack-([1-5])$/);
+      if (match) {
+        selectPack(Number(match[1]));
+      }
+    });
+  </script>
+</body>
+
+</html>
